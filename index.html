@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+  <head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jogo da velha</title>
+  <style>
+      body{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+      }
+  
+    .tabuleiro{
+      display: grid;
+      grid-template-columns: repeat(3,100px);
+      gap: 10px;
+    }
+    .celula {
+      display: flex;
+      background-color: pink;
+      width: 100px;
+      height: 100px;
+      justify-content: center;
+      align-items: center;
+      font-size: 46px;
+      cursor: pointer;
+    }
+    #botaoReiniciar {
+    margin-top: 20px;
+    padding: 20px;} 
+  </style>
+  </head>
+  <body>
+  <div id="tabuleiro-jogo" class="tabuleiro">
+    <button class="celula"></button>
+    <button class="celula"></button>
+    <button class="celula"></button>
+    <button class="celula"></button>
+    <button class="celula"></button>
+    <button class="celula"></button>
+    <button class="celula"></button>
+    <button class="celula"></button>
+    <button class="celula"></button>
+    
+  </div>
+  <button id="botaoReiniciar">Reiniciar o jogo</button>
+  <script src="script.js"></script>
+  </body>
+</html>
